@@ -5,58 +5,201 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="MAJYRA Technologies - Technology for a Smarter Tomorrow">
+<meta name="theme-color" content="#070b16">
 <title>MAJYRA Technologies | Imagine. Innovate. Inspire.</title>
+
 <style>
-:root{--bg:#070b16;--panel:#101a2d;--blue:#168cff;--cyan:#00d9ff;--text:#f4f7ff;--muted:#aab8ce}
+:root{
+  --bg:#070b16;
+  --panel:#101a2d;
+  --blue:#168cff;
+  --cyan:#00d9ff;
+  --text:#f4f7ff;
+  --muted:#aab8ce;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+body{
+  margin:0;
+  font-family:Arial,Tahoma,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.8;
+}
 a{text-decoration:none;color:inherit}
-header{position:sticky;top:0;z-index:10;background:#080e1cf5;border-bottom:1px solid #20314b;padding:14px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
-.logo{font-size:25px;font-weight:bold;letter-spacing:2px;color:var(--cyan)}
+header{
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:#080e1cf5;
+  border-bottom:1px solid #20314b;
+  padding:14px 6%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.logo{
+  font-size:25px;
+  font-weight:bold;
+  letter-spacing:2px;
+  color:var(--cyan);
+}
 nav{display:flex;gap:16px;flex-wrap:wrap}
 nav a{font-size:14px;color:#dce8fa}
 nav a:hover{color:var(--cyan)}
-button{cursor:pointer;border:0;border-radius:9px;padding:11px 17px;font-weight:bold}
-.lang{background:#172944;color:white;border:1px solid #345477}
-.hero{min-height:510px;padding:85px 7%;display:flex;align-items:center;background:radial-gradient(circle at 80% 30%,#123c68 0,transparent 38%),linear-gradient(135deg,#070b16,#0d1c34)}
+button{
+  cursor:pointer;
+  border:0;
+  border-radius:9px;
+  padding:11px 17px;
+  font-weight:bold;
+}
+.lang{
+  background:#172944;
+  color:white;
+  border:1px solid #345477;
+}
+.hero{
+  min-height:510px;
+  padding:85px 7%;
+  display:flex;
+  align-items:center;
+  background:
+    radial-gradient(circle at 80% 30%,#123c68 0,transparent 38%),
+    linear-gradient(135deg,#070b16,#0d1c34);
+}
 .hero-content{max-width:750px}
 .eyebrow{color:var(--cyan);font-weight:bold}
-h1{font-size:clamp(38px,7vw,66px);line-height:1.3;margin:12px 0}
-.gradient{background:linear-gradient(90deg,#00d9ff,#438bff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);font-size:18px;max-width:650px}
-.primary{display:inline-block;margin-top:15px;background:linear-gradient(90deg,#087cff,#00c9e9);color:white;padding:12px 25px;border-radius:9px}
+h1{
+  font-size:clamp(38px,7vw,66px);
+  line-height:1.3;
+  margin:12px 0;
+}
+.gradient{
+  background:linear-gradient(90deg,#00d9ff,#438bff);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.hero p{
+  color:var(--muted);
+  font-size:18px;
+  max-width:650px;
+}
+.primary{
+  display:inline-block;
+  margin-top:15px;
+  background:linear-gradient(90deg,#087cff,#00c9e9);
+  color:white;
+  padding:12px 25px;
+  border-radius:9px;
+}
 section{padding:65px 7%}
 .section-title{text-align:center;margin-bottom:35px}
 .section-title h2{font-size:32px;margin-bottom:5px}
 .section-title p{color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{background:var(--panel);border:1px solid #223653;border-radius:15px;padding:25px;transition:.2s}
-.card:hover{transform:translateY(-5px);border-color:var(--blue)}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.card{
+  background:var(--panel);
+  border:1px solid #223653;
+  border-radius:15px;
+  padding:25px;
+  transition:.2s;
+}
+.card:hover{
+  transform:translateY(-5px);
+  border-color:var(--blue);
+}
 .card h3{color:var(--cyan)}
 .card p{color:var(--muted)}
 .about{background:#0b1425}
-.tutor-wrap{max-width:850px;margin:auto;background:var(--panel);border:1px solid #29415f;border-radius:16px;padding:22px}
-.tutor-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid #29415f;padding-bottom:12px}
+.tutor-wrap{
+  max-width:850px;
+  margin:auto;
+  background:var(--panel);
+  border:1px solid #29415f;
+  border-radius:16px;
+  padding:22px;
+}
+.tutor-head{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+  border-bottom:1px solid #29415f;
+  padding-bottom:12px;
+}
 .status{color:#48e4a1;font-size:13px}
-#chat{height:300px;overflow-y:auto;padding:15px 0;display:flex;flex-direction:column;gap:12px}
-.bubble{max-width:90%;padding:12px 15px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+#chat{
+  height:300px;
+  overflow-y:auto;
+  padding:15px 0;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.bubble{
+  max-width:90%;
+  padding:12px 15px;
+  border-radius:12px;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+}
 .bot{background:#1a2d49;align-self:flex-start}
 .user{background:#075ba7;align-self:flex-end}
 .chat-controls{display:flex;gap:8px}
-.chat-controls input{flex:1;min-width:0;padding:13px;border-radius:9px;border:1px solid #345477;background:#07101f;color:white;font-size:15px}
-.send{background:linear-gradient(90deg,#087cff,#00c9e9);color:white;min-width:85px}
+.chat-controls input{
+  flex:1;
+  min-width:0;
+  padding:13px;
+  border-radius:9px;
+  border:1px solid #345477;
+  background:#07101f;
+  color:white;
+  font-size:15px;
+}
+.send{
+  background:linear-gradient(90deg,#087cff,#00c9e9);
+  color:white;
+  min-width:85px;
+}
 .send:disabled{opacity:.5;cursor:not-allowed}
 .note{color:var(--muted);font-size:12px}
-.socials{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:15px}
-footer{text-align:center;padding:35px 15px;border-top:1px solid #20314b;color:var(--muted)}
-@media(max-width:600px){header{justify-content:center}nav{justify-content:center}.hero{padding:60px 6%}section{padding:50px 6%}}
+.socials{
+  display:flex;
+  justify-content:center;
+  gap:18px;
+  flex-wrap:wrap;
+  margin:15px;
+}
+.socials a{color:var(--cyan)}
+.socials a:hover{text-decoration:underline}
+footer{
+  text-align:center;
+  padding:35px 15px;
+  border-top:1px solid #20314b;
+  color:var(--muted);
+}
+@media(max-width:600px){
+  header{justify-content:center}
+  nav{justify-content:center}
+  .hero{padding:60px 6%}
+  section{padding:50px 6%}
+}
 </style>
 </head>
+
 <body>
 
 <header>
 <a class="logo" href="#home">MAJYRA</a>
+
 <nav>
 <a href="#home" data-fa="خانه" data-en="Home" data-ps="کور">خانه</a>
 <a href="#about" data-fa="درباره ما" data-en="About" data-ps="زموږ په اړه">درباره ما</a>
@@ -64,19 +207,34 @@ footer{text-align:center;padding:35px 15px;border-top:1px solid #20314b;color:va
 <a href="#tutor" data-fa="آموزگار هوشمند" data-en="AI Tutor" data-ps="هوښیار ښوونکی">آموزگار هوشمند</a>
 <a href="#contact" data-fa="تماس" data-en="Contact" data-ps="اړیکه">تماس</a>
 </nav>
+
 <button class="lang" onclick="changeLanguage()">EN / FA / PS</button>
 </header>
 
 <main>
+
 <section class="hero" id="home">
 <div class="hero-content">
 <div class="eyebrow">MAJYRA TECHNOLOGIES</div>
+
 <h1>
 <span data-fa="آینده را" data-en="Imagine the" data-ps="راتلونکی">آینده را</span>
 <span class="gradient" data-fa="هوشمند بساز" data-en="Future" data-ps="هوښیار جوړ کړئ">هوشمند بساز</span>
 </h1>
-<p data-fa="ما با قدرت فناوری و هوش مصنوعی، فرصت‌های تازه‌ای برای یادگیری و پیشرفت ایجاد می‌کنیم." data-en="We create new opportunities for learning and progress through technology and artificial intelligence." data-ps="موږ د ټکنالوژۍ او مصنوعي ځیرکتیا له لارې د زده کړې او پرمختګ نوې لارې رامنځته کوو.">ما با قدرت فناوری و هوش مصنوعی، فرصت‌های تازه‌ای برای یادگیری و پیشرفت ایجاد می‌کنیم.</p>
-<a class="primary" href="#tutor" data-fa="ورود به MAJYRA Tutor" data-en="Explore MAJYRA Tutor" data-ps="MAJYRA Tutor ته لاړ شئ">ورود به MAJYRA Tutor</a>
+
+<p
+data-fa="ما با قدرت فناوری و هوش مصنوعی، فرصت‌های تازه‌ای برای یادگیری و پیشرفت ایجاد می‌کنیم."
+data-en="We create new opportunities for learning and progress through technology and artificial intelligence."
+data-ps="موږ د ټکنالوژۍ او مصنوعي ځیرکتیا له لارې د زده کړې او پرمختګ نوې لارې رامنځته کوو.">
+ما با قدرت فناوری و هوش مصنوعی، فرصت‌های تازه‌ای برای یادگیری و پیشرفت ایجاد می‌کنیم.
+</p>
+
+<a class="primary" href="#tutor"
+data-fa="ورود به MAJYRA Tutor"
+data-en="Explore MAJYRA Tutor"
+data-ps="MAJYRA Tutor ته لاړ شئ">
+ورود به MAJYRA Tutor
+</a>
 </div>
 </section>
 
@@ -85,8 +243,14 @@ footer{text-align:center;padding:35px 15px;border-top:1px solid #20314b;color:va
 <h2 data-fa="درباره MAJYRA" data-en="About MAJYRA" data-ps="د MAJYRA په اړه">درباره MAJYRA</h2>
 <p data-fa="فناوری برای فردایی هوشمندتر" data-en="Technology for a Smarter Tomorrow" data-ps="د هوښیار سبا لپاره ټکنالوژي">فناوری برای فردایی هوشمندتر</p>
 </div>
+
 <div style="max-width:850px;margin:auto;text-align:center;color:var(--muted)">
-<p data-fa="MAJYRA Technologies یک برند فناوری‌محور با تمرکز بر نوآوری، هوش مصنوعی و راهکارهای دیجیتال است. هدف ما ساده‌تر ساختن یادگیری و دسترسی به فناوری برای همه است." data-en="MAJYRA Technologies is a technology-focused brand dedicated to innovation, artificial intelligence, and digital solutions. Our goal is to make learning and technology more accessible." data-ps="MAJYRA Technologies د ټکنالوژۍ یو نوښتګر برانډ دی چې پر مصنوعي ځیرکتیا او ډیجیټلي حل لارو تمرکز کوي. زموږ موخه زده کړه او ټکنالوژۍ ته لاسرسی اسانه کول دي.">MAJYRA Technologies یک برند فناوری‌محور با تمرکز بر نوآوری، هوش مصنوعی و راهکارهای دیجیتال است. هدف ما ساده‌تر ساختن یادگیری و دسترسی به فناوری برای همه است.</p>
+<p
+data-fa="MAJYRA Technologies یک برند فناوری‌محور با تمرکز بر نوآوری، هوش مصنوعی و راهکارهای دیجیتال است. هدف ما ساده‌تر ساختن یادگیری و دسترسی به فناوری برای همه است."
+data-en="MAJYRA Technologies is a technology-focused brand dedicated to innovation, artificial intelligence, and digital solutions. Our goal is to make learning and technology more accessible."
+data-ps="MAJYRA Technologies د ټکنالوژۍ یو نوښتګر برانډ دی چې پر مصنوعي ځیرکتیا او ډیجیټلي حل لارو تمرکز کوي. زموږ موخه زده کړه او ټکنالوژۍ ته لاسرسی اسانه کول دي.">
+MAJYRA Technologies یک برند فناوری‌محور با تمرکز بر نوآوری، هوش مصنوعی و راهکارهای دیجیتال است. هدف ما ساده‌تر ساختن یادگیری و دسترسی به فناوری برای همه است.
+</p>
 </div>
 </section>
 
@@ -95,10 +259,27 @@ footer{text-align:center;padding:35px 15px;border-top:1px solid #20314b;color:va
 <h2 data-fa="خدمات و راهکارها" data-en="Services & Solutions" data-ps="خدمتونه او حل لارې">خدمات و راهکارها</h2>
 <p data-fa="ایده‌های امروز، راهکارهای فردا" data-en="Today's ideas, tomorrow's solutions" data-ps="د نن ورځې نظریې، د سبا حل لارې">ایده‌های امروز، راهکارهای فردا</p>
 </div>
+
 <div class="cards">
-<div class="card"><h3>01 | AI</h3><h3 data-fa="هوش مصنوعی" data-en="Artificial Intelligence" data-ps="مصنوعي ځیرکتیا">هوش مصنوعی</h3><p data-fa="راهکارهای هوشمند برای یادگیری و زندگی دیجیتال." data-en="Smart solutions for learning and digital life." data-ps="د زده کړې او ډیجیټلي ژوند لپاره هوښیارې حل لارې.">راهکارهای هوشمند برای یادگیری و زندگی دیجیتال.</p></div>
-<div class="card"><h3>02 | EDUCATION</h3><h3 data-fa="فناوری آموزشی" data-en="Educational Technology" data-ps="ښوونیزه ټکنالوژي">فناوری آموزشی</h3><p data-fa="ابزارهای نوین برای یادگیری آسان‌تر و مؤثرتر." data-en="Modern tools for easier and more effective learning." data-ps="د اسانه او اغېزمنې زده کړې لپاره عصري وسایل.">ابزارهای نوین برای یادگیری آسان‌تر و مؤثرتر.</p></div>
-<div class="card"><h3>03 | DIGITAL</h3><h3 data-fa="راهکارهای دیجیتال" data-en="Digital Solutions" data-ps="ډیجیټلي حل لارې">راهکارهای دیجیتال</h3><p data-fa="ایجاد تجربه‌های دیجیتال مدرن و کاربردی." data-en="Creating modern and useful digital experiences." data-ps="د عصري او ګټورو ډیجیټلي تجربو جوړول.">ایجاد تجربه‌های دیجیتال مدرن و کاربردی.</p></div>
+
+<div class="card">
+<h3>01 | AI</h3>
+<h3 data-fa="هوش مصنوعی" data-en="Artificial Intelligence" data-ps="مصنوعي ځیرکتیا">هوش مصنوعی</h3>
+<p data-fa="راهکارهای هوشمند برای یادگیری و زندگی دیجیتال." data-en="Smart solutions for learning and digital life." data-ps="د زده کړې او ډیجیټلي ژوند لپاره هوښیارې حل لارې.">راهکارهای هوشمند برای یادگیری و زندگی دیجیتال.</p>
+</div>
+
+<div class="card">
+<h3>02 | EDUCATION</h3>
+<h3 data-fa="فناوری آموزشی" data-en="Educational Technology" data-ps="ښوونیزه ټکنالوژي">فناوری آموزشی</h3>
+<p data-fa="ابزارهای نوین برای یادگیری آسان‌تر و مؤثرتر." data-en="Modern tools for easier and more effective learning." data-ps="د اسانه او اغېزمنې زده کړې لپاره عصري وسایل.">ابزارهای نوین برای یادگیری آسان‌تر و مؤثرتر.</p>
+</div>
+
+<div class="card">
+<h3>03 | DIGITAL</h3>
+<h3 data-fa="راهکارهای دیجیتال" data-en="Digital Solutions" data-ps="ډیجیټلي حل لارې">راهکارهای دیجیتال</h3>
+<p data-fa="ایجاد تجربه‌های دیجیتال مدرن و کاربردی." data-en="Creating modern and useful digital experiences." data-ps="د عصري او ګټورو ډیجیټلي تجربو جوړول.">ایجاد تجربه‌های دیجیتال مدرن و کاربردی.</p>
+</div>
+
 </div>
 </section>
 
@@ -107,19 +288,35 @@ footer{text-align:center;padding:35px 15px;border-top:1px solid #20314b;color:va
 <h2>MAJYRA <span class="gradient">Tutor</span></h2>
 <p data-fa="آموزگار هوشمند برای صنف‌های هفتم تا دوازدهم" data-en="AI Tutor for Grades 7–12" data-ps="له اووم څخه تر دولسم ټولګي پورې هوښیار ښوونکی">آموزگار هوشمند برای صنف‌های هفتم تا دوازدهم</p>
 </div>
+
 <div class="tutor-wrap">
+
 <div class="tutor-head">
 <strong>MAJYRA Tutor AI</strong>
-<span class="status" id="status" data-fa="آماده پاسخ‌گویی" data-en="Ready" data-ps="ځواب ته چمتو">آماده پاسخ‌گویی</span>
+<span class="status" id="status">آماده پاسخ‌گویی</span>
 </div>
+
 <div id="chat" aria-live="polite">
-<div class="bubble bot" data-fa="به MAJYRA Tutor خوش آمدید؛ پرسش‌های درسی خود را بنویس و پاسخ آموزشی دریافت کن." data-en="Welcome to MAJYRA Tutor. Ask your study questions and receive explanations." data-ps="MAJYRA Tutor ته ښه راغلاست؛ خپلې درسي پوښتنې ولیکئ او ځوابونه ترلاسه کړئ.">به MAJYRA Tutor خوش آمدید؛ پرسش‌های درسی خود را بنویس و پاسخ آموزشی دریافت کن.</div>
+<div class="bubble bot"
+data-fa="به MAJYRA Tutor خوش آمدید؛ پرسش‌های درسی خود را بنویس و پاسخ آموزشی دریافت کن."
+data-en="Welcome to MAJYRA Tutor. Ask your study questions and receive explanations."
+data-ps="MAJYRA Tutor ته ښه راغلاست؛ خپلې درسي پوښتنې ولیکئ او ځوابونه ترلاسه کړئ.">
+به MAJYRA Tutor خوش آمدید؛ پرسش‌های درسی خود را بنویس و پاسخ آموزشی دریافت کن.
 </div>
+</div>
+
 <div class="chat-controls">
-<input id="message" type="text" placeholder="پرسش درسی خود را بنویسید..." autocomplete="off">
+<input id="message" type="text" placeholder="پرسش درسی خود را بنویسید..." autocomplete="off" maxlength="5000">
 <button class="send" id="send" onclick="sendMessage()">ارسال</button>
 </div>
-<p class="note" data-fa="پاسخ‌ها توسط هوش مصنوعی تولید می‌شوند؛ اطلاعات مهم را بررسی کنید." data-en="AI-generated answers may need verification." data-ps="د مصنوعي ځیرکتیا ځوابونه باید وکتل شي.">پاسخ‌ها توسط هوش مصنوعی تولید می‌شوند؛ اطلاعات مهم را بررسی کنید.</p>
+
+<p class="note"
+data-fa="پاسخ‌ها توسط هوش مصنوعی تولید می‌شوند؛ اطلاعات مهم را بررسی کنید."
+data-en="AI-generated answers may need verification."
+data-ps="د مصنوعي ځیرکتیا ځوابونه باید وکتل شي.">
+پاسخ‌ها توسط هوش مصنوعی تولید می‌شوند؛ اطلاعات مهم را بررسی کنید.
+</p>
+
 </div>
 </section>
 
@@ -128,14 +325,16 @@ footer{text-align:center;padding:35px 15px;border-top:1px solid #20314b;color:va
 <h2 data-fa="با ما در ارتباط باشید" data-en="Connect With Us" data-ps="له موږ سره اړیکه ونیسئ">با ما در ارتباط باشید</h2>
 <p>MAJYRA Technologies</p>
 </div>
+
 <div class="socials">
-<a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
-<a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
-<a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
-<a href="https://www.telegram.org/" target="_blank" rel="noopener">Telegram</a>
-<a href="https://www.whatsapp.com/" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+<a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+<a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+<a href="https://www.telegram.org/" target="_blank" rel="noopener noreferrer">Telegram</a>
+<a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
 </div>
 </section>
+
 </main>
 
 <footer>
@@ -146,80 +345,177 @@ footer{text-align:center;padding:35px 15px;border-top:1px solid #20314b;color:va
 
 <script>
 const API_URL = "https://magyra-tutor-api.mohammadiabdulmajid85.workers.dev";
+
 let currentLanguage = "fa";
+let isSending = false;
 
-function changeLanguage(){
-  const languages=["fa","en","ps"];
-  currentLanguage=languages[(languages.indexOf(currentLanguage)+1)%languages.length];
-  document.documentElement.lang=currentLanguage;
-  document.documentElement.dir=currentLanguage==="en"?"ltr":"rtl";
+const translations = {
+  fa: {
+    ready: "آماده پاسخ‌گویی",
+    thinking: "در حال پاسخ‌گویی...",
+    waiting: "لطفاً منتظر بمانید...",
+    error: "ارتباط برقرار نشد.",
+    placeholder: "پرسش درسی خود را بنویسید...",
+    send: "ارسال"
+  },
+  en: {
+    ready: "Ready",
+    thinking: "Thinking...",
+    waiting: "Please wait...",
+    error: "Connection failed.",
+    placeholder: "Write your study question...",
+    send: "Send"
+  },
+  ps: {
+    ready: "ځواب ته چمتو",
+    thinking: "د فکر په حال کې...",
+    waiting: "مهرباني وکړئ انتظار وکړئ...",
+    error: "اړیکه ناکامه شوه.",
+    placeholder: "خپله درسي پوښتنه ولیکئ...",
+    send: "لېږل"
+  }
+};
 
-  document.querySelectorAll("[data-"+currentLanguage+"]").forEach(el=>{
-    el.textContent=el.getAttribute("data-"+currentLanguage);
-  });
+function changeLanguage() {
+  const languages = ["fa", "en", "ps"];
 
-  const input=document.getElementById("message");
-  input.placeholder=currentLanguage==="en"?"Write your study question...":currentLanguage==="ps"?"خپله درسي پوښتنه ولیکئ...":"پرسش درسی خود را بنویسید...";
-  document.getElementById("send").textContent=currentLanguage==="en"?"Send":currentLanguage==="ps"?"لېږل":"ارسال";
+  currentLanguage =
+    languages[(languages.indexOf(currentLanguage) + 1) % languages.length];
+
+  document.documentElement.lang = currentLanguage;
+  document.documentElement.dir =
+    currentLanguage === "en" ? "ltr" : "rtl";
+
+  document.querySelectorAll("[data-" + currentLanguage + "]")
+    .forEach(element => {
+      element.textContent =
+        element.getAttribute("data-" + currentLanguage);
+    });
+
+  const t = translations[currentLanguage];
+
+  document.getElementById("message").placeholder = t.placeholder;
+  document.getElementById("send").textContent = t.send;
+
+  if (!isSending) {
+    document.getElementById("status").textContent = t.ready;
+  }
 }
 
-function addBubble(text,type){
-  const chat=document.getElementById("chat");
-  const bubble=document.createElement("div");
-  bubble.className="bubble "+type;
-  bubble.textContent=text;
+function addBubble(text, type) {
+  const chat = document.getElementById("chat");
+  const bubble = document.createElement("div");
+
+  bubble.className = "bubble " + type;
+  bubble.textContent = text;
+
   chat.appendChild(bubble);
-  chat.scrollTop=chat.scrollHeight;
+  chat.scrollTop = chat.scrollHeight;
+
   return bubble;
 }
 
-async function sendMessage(){
-  const input=document.getElementById("message");
-  const button=document.getElementById("send");
-  const status=document.getElementById("status");
-  const message=input.value.trim();
-  if(!message)return;
+async function sendMessage() {
+  if (isSending) return;
 
-  addBubble(message,"user");
-  input.value="";
-  button.disabled=true;
-  status.textContent=currentLanguage==="en"?"Thinking...":currentLanguage==="ps"?"د فکر په حال کې...":"در حال پاسخ‌گویی...";
-  const waiting=addBubble(currentLanguage==="en"?"Please wait...":currentLanguage==="ps"?"مهرباني وکړئ انتظار وکړئ...":"لطفاً منتظر بمانید...","bot");
+  const input = document.getElementById("message");
+  const button = document.getElementById("send");
+  const status = document.getElementById("status");
 
-  try{
-    const response=await fetch(API_URL,{
-      method:"POST",
-      headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({message:message})
+  const message = input.value.trim();
+
+  if (!message) return;
+
+  isSending = true;
+
+  const t = translations[currentLanguage];
+
+  addBubble(message, "user");
+  input.value = "";
+
+  button.disabled = true;
+  status.textContent = t.thinking;
+
+  const waiting = addBubble(t.waiting, "bot");
+
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 45000);
+
+  try {
+    const response = await fetch(API_URL, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        message: message
+      }),
+      cache: "no-store",
+      credentials: "omit",
+      signal: controller.signal
     });
 
-    if(!response.ok)throw new Error("HTTP "+response.status);
+    const data = await response.json();
 
-    const data=await response.json();
-    const answer=data.reply||data.answer;
+    if (!response.ok) {
+      throw new Error(
+        data.details ||
+        data.error ||
+        "HTTP " + response.status
+      );
+    }
 
-    if(!answer)throw new Error("No answer returned");
+    const answer = data.reply || data.answer;
 
-    waiting.textContent=answer;
-    status.textContent=currentLanguage==="en"?"Ready":currentLanguage==="ps"?"ځواب ته چمتو":"آماده پاسخ‌گویی";
-  }catch(error){
-    waiting.textContent=currentLanguage==="en"
-      ?"Sorry, connection failed. Please try again later."
-      :currentLanguage==="ps"
-      ?"بښنه غواړو، اړیکه ناکامه شوه. بیا هڅه وکړئ."
-      :"متأسفانه ارتباط برقرار نشد. لطفاً دوباره تلاش کنید.";
-    status.textContent=currentLanguage==="en"?"Connection error":currentLanguage==="ps"?"د اړیکې ستونزه":"خطای ارتباط";
-    console.error(error);
-  }finally{
-    button.disabled=false;
+    if (typeof answer !== "string" || !answer.trim()) {
+      throw new Error("No valid answer received");
+    }
+
+    waiting.textContent = answer;
+    status.textContent = t.ready;
+
+  } catch (error) {
+    console.error("MAJYRA Tutor error:", error);
+
+    let errorMessage = t.error;
+
+    if (error.name === "AbortError") {
+      errorMessage = currentLanguage === "en"
+        ? "Request timed out. Please try again."
+        : currentLanguage === "ps"
+        ? "د غوښتنې وخت پای ته ورسېد. بیا هڅه وکړئ."
+        : "زمان پاسخ‌گویی تمام شد. لطفاً دوباره تلاش کنید.";
+    } else if (error.message.startsWith("HTTP ")) {
+      errorMessage += " " + error.message;
+    } else if (error.message !== "Failed to fetch") {
+      errorMessage += " " + error.message;
+    }
+
+    waiting.textContent = errorMessage;
+
+    status.textContent = currentLanguage === "en"
+      ? "Connection error"
+      : currentLanguage === "ps"
+      ? "د اړیکې ستونزه"
+      : "خطای ارتباط";
+
+  } finally {
+    clearTimeout(timeout);
+    isSending = false;
+    button.disabled = false;
     input.focus();
   }
 }
 
-document.getElementById("message").addEventListener("keydown",function(event){
-  if(event.key==="Enter")sendMessage();
-});
+document.getElementById("message")
+  .addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+      event.preventDefault();
+      sendMessage();
+    }
+  });
 </script>
+
 </body>
   </html>
   
